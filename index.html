@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kebijakan Privasi — Warkop Gaul</title>
+<style>
+  :root {
+    --coffee-dark: #3E2723;
+    --coffee-medium: #6D4C41;
+    --gold: #C9A227;
+    --bg: #FAF6F1;
+    --text: #2B2320;
+    --muted: #6b6259;
+    --border: #E4D9CC;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    border-bottom: 3px solid var(--gold);
+    padding-bottom: 20px;
+    margin-bottom: 32px;
+  }
+  h1 {
+    color: var(--coffee-dark);
+    font-size: 28px;
+    margin: 0 0 8px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  h2 {
+    color: var(--coffee-dark);
+    font-size: 19px;
+    margin-top: 36px;
+    border-left: 4px solid var(--gold);
+    padding-left: 12px;
+  }
+  h3 {
+    color: var(--coffee-medium);
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  p, li { font-size: 15px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #F1E7D8;
+    color: var(--coffee-dark);
+  }
+  .badge {
+    display: inline-block;
+    background: #EAF6EC;
+    color: #2E7D32;
+    border: 1px solid #BFE3C4;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .fill-me {
+    background: #FFF6DA;
+    border: 1px dashed #D9B84A;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  a { color: var(--coffee-medium); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Kebijakan Privasi — Warkop Gaul</h1>
+    <div class="meta">
+      Terakhir diperbarui: <span class="fill-me">28 Juli 2026</span> &nbsp;•&nbsp;
+      Berlaku untuk aplikasi Android <strong>Warkop Gaul</strong>
+      (ID paket: <code>com.midieaje.warkopgaul</code>)
+    </div>
+  </header>
+
+  <p>
+    Warkop Gaul("<strong>Aplikasi</strong>") adalah aplikasi kasir (POS) untuk kafe dan warkop
+    yang dikembangkan oleh <span class="fill-me">Midieaje</span> ("<strong>kami</strong>").
+    Kebijakan Privasi ini menjelaskan data apa saja yang diproses saat Anda menggunakan Aplikasi,
+    bagaimana data itu disimpan, dan pilihan yang Anda miliki.
+  </p>
+
+  <p>
+    <span class="badge">Ringkas</span>
+    Aplikasi ini dirancang <strong>local-first</strong>: seluruh data produk, transaksi, dan
+    pengaturan toko Anda disimpan hanya di penyimpanan lokal HP tempat Aplikasi terpasang.
+    Kami (pengembang) <strong>tidak memiliki server</strong> dan <strong>tidak dapat melihat data toko Anda</strong>.
+    Data hanya meninggalkan perangkat Anda jika: (a) Anda secara sadar membuat &amp; membagikan
+    kode ekspor cadangan sendiri, (b) melalui iklan Google AdMob, atau (c) melalui pembelian
+    dalam aplikasi yang diproses oleh Google Play Billing.
+  </p>
+
+  <h2>1. Data yang Kami Kumpulkan &amp; Cara Penyimpanannya</h2>
+
+  <h3>1.1 Data yang disimpan lokal di perangkat Anda</h3>
+  <table>
+    <tr><th>Jenis data</th><th>Contoh</th><th>Ke mana data ini pergi?</th></tr>
+    <tr>
+      <td>Data akun kasir internal</td>
+      <td>Nama pengguna, PIN kasir, peran (Admin/Kasir)</td>
+      <td>Hanya database lokal (SQLite/Room) di HP. Tidak dikirim ke mana pun.</td>
+    </tr>
+    <tr>
+      <td>Data produk &amp; inventaris</td>
+      <td>Nama produk, harga, stok, kategori, foto produk yang Anda pilih dari galeri</td>
+      <td>Hanya database lokal di HP.</td>
+    </tr>
+    <tr>
+      <td>Data transaksi</td>
+      <td>Item terjual, total, diskon, pajak, metode pembayaran, nomor meja</td>
+      <td>Hanya database lokal di HP.</td>
+    </tr>
+    <tr>
+      <td>Pengaturan toko</td>
+      <td>Nama &amp; alamat toko, gambar QRIS, nama/nomor rekening bank yang Anda input</td>
+      <td>Hanya database lokal di HP.</td>
+    </tr>
+    <tr>
+      <td>Perangkat printer Bluetooth</td>
+      <td>Nama &amp; alamat MAC printer thermal yang sudah Anda pasangkan (pair)</td>
+      <td>Hanya digunakan di HP untuk mengirim data cetak struk ke printer. Tidak dikirim ke internet.</td>
+    </tr>
+  </table>
+  <p>
+    Karena semua data di atas tersimpan lokal, <strong>meng-uninstall Aplikasi akan menghapus
+    seluruh data tersebut secara permanen</strong>, kecuali Anda sudah membuat cadangan manual
+    (lihat bagian 1.2). Anda juga dapat menghapus semua data transaksi kapan saja lewat menu
+    "Sinkronisasi &amp; Backup Lokal → Zona Bahaya" di dalam Aplikasi.
+  </p>
+
+  <h3>1.2 Ekspor / Impor data (cadangan manual)</h3>
+  <p>
+    Aplikasi menyediakan fitur "Ekspor Data" yang mengubah data toko Anda menjadi sebuah kode teks
+    (JSON) dan menyalinnya ke clipboard HP Anda. Aplikasi <strong>tidak mengunggah kode ini ke
+    server manapun</strong> — Anda sendiri yang memutuskan mau disimpan di mana (misalnya Notes,
+    email ke diri sendiri, atau chat pribadi) dan kapan mau menempelkannya kembali ("Impor Data")
+    di perangkat yang sama atau perangkat lain. Simpan kode ini di tempat yang aman karena berisi
+    data bisnis Anda.
+  </p>
+
+  <h3>1.3 Data dari pihak ketiga yang terintegrasi</h3>
+
+  <h3>a) Google AdMob (Iklan)</h3>
+  <p>
+    Aplikasi versi gratis menampilkan iklan banner, iklan sela (interstitial), dan iklan berhadiah
+    (rewarded) dari Google AdMob. AdMob dapat mengumpulkan data seperti Advertising ID, informasi
+    perangkat, dan data interaksi iklan untuk menampilkan dan mengukur iklan, termasuk iklan yang
+    dipersonalisasi (tergantung pengaturan privasi/consent perangkat Anda). Kami tidak mengontrol
+    dan tidak menerima data pribadi ini dari Google — silakan baca
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>
+    dan <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">kebijakan data AdMob</a>
+    untuk detailnya. Anda dapat menghapus iklan dengan berlangganan fitur "Pro" (lihat bagian b).
+  </p>
+
+  <h3>b) Google Play Billing (Pembelian Pro)</h3>
+  <p>
+    Fitur "Upgrade ke Pro" (bebas iklan selamanya) diproses sepenuhnya melalui Google Play Billing.
+    Kami <strong>tidak pernah menerima atau menyimpan</strong> informasi kartu/pembayaran Anda — semua
+    transaksi ditangani oleh akun Google Play Anda sesuai
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google Play</a>.
+    Aplikasi hanya menyimpan status "sudah Pro atau belum" secara lokal di HP Anda.
+  </p>
+
+  <h2>2. Izin (Permission) yang Digunakan Aplikasi</h2>
+  <table>
+    <tr><th>Izin</th><th>Untuk apa</th></tr>
+    <tr><td>Internet &amp; Status Jaringan</td><td>Memuat iklan AdMob dan berkomunikasi dengan Google Play Billing.</td></tr>
+    <tr><td>Bluetooth (Connect/Scan)</td><td>Mencari &amp; terhubung ke printer struk thermal Bluetooth Anda. <strong>Tidak</strong> digunakan untuk melacak lokasi Anda — izin lokasi tidak diminta untuk pemindaian Bluetooth ini.</td></tr>
+  </table>
+  <p>
+    Aplikasi <strong>tidak meminta</strong> izin Kamera, Kontak, Lokasi, Mikrofon, atau akses
+    penyimpanan umum. Pemilihan foto produk/QRIS menggunakan pemilih galeri sistem Android yang
+    tidak memerlukan izin tambahan.
+  </p>
+
+  <h2>3. Yang TIDAK Kami Lakukan</h2>
+  <ul>
+    <li>Kami tidak mengoperasikan server cloud dan tidak menyimpan salinan data toko Anda di luar perangkat Anda.</li>
+    <li>Kami tidak menjual data pengguna kepada pihak ketiga.</li>
+    <li>Kami tidak membagikan data transaksi atau data pelanggan Anda ke pihak ketiga mana pun (di luar penyedia iklan/pembayaran yang disebut di atas).</li>
+    <li>Kami tidak melacak lokasi GPS Anda.</li>
+  </ul>
+
+  <h2>4. Keamanan Data</h2>
+  <p>
+    Karena data disimpan secara lokal, keamanannya bergantung pada keamanan perangkat Anda sendiri
+    (kunci layar, enkripsi perangkat Android). Kami menyarankan Anda mengaktifkan kunci layar pada
+    HP kasir dan membuat cadangan (ekspor data) secara berkala mengingat data <em>tidak</em>
+    tersimpan di cloud.
+  </p>
+
+  <h2>5. Privasi Anak</h2>
+  <p>
+    Aplikasi ini ditujukan untuk pelaku usaha (kafe/warkop) dan bukan ditujukan untuk anak-anak
+    di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan data dari anak-anak.
+  </p>
+
+  <h2>6. Hak Anda</h2>
+  <p>
+    Karena semua data ada di perangkat Anda, Anda memiliki kendali penuh: Anda dapat melihat,
+    mengekspor, atau menghapus seluruh data kapan saja langsung dari dalam Aplikasi (menu
+    "Sinkronisasi &amp; Backup Lokal"), atau menghapusnya sepenuhnya dengan meng-uninstall Aplikasi.
+  </p>
+
+  <h2>7. Perubahan Kebijakan Ini</h2>
+  <p>
+    Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu, misalnya saat menambah fitur
+    baru. Tanggal "Terakhir diperbarui" di bagian atas halaman ini akan mencerminkan perubahan
+    tersebut. Perubahan signifikan akan kami sampaikan melalui catatan pembaruan (changelog) di
+    Google Play.
+  </p>
+
+  <h2>8. Kontak</h2>
+  <p>
+    Jika Anda punya pertanyaan tentang Kebijakan Privasi ini atau ingin melaporkan masalah privasi,
+    silakan hubungi kami di:
+  </p>
+  <p>
+    📧 <span class="fill-me">midie.aje@gmail.com</span><br>
+      </p>
+
+
+
+</div>
+</body>
+</html>
